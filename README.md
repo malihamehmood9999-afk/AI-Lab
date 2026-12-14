@@ -1,22 +1,43 @@
 # AI-Lab
-Related to AI Lab
 
-## Date: 28-09-2026
+This repository contains my lab tasks and assignments for the **Artificial Intelligence** course. The work focuses mainly on **Machine Learning**, along with related topics such as Natural Language Processing (NLP).
 
-### Topics Covered Today
-- Python Functions
-- File Handling
+## Topics Covered
+- Machine Learning (main focus)
+- Introduction to Natural Language Processing (NLP)
+- Data preprocessing and analysis
+- Model building and evaluation
 
-### Work Done
-1. **Functions**
-   - Currency converter function `chng(a)` (GBP to PKR conversion)
-   - Bank account functions: `deposit()`, `withdraw()`, `check_balance()`
-   - Used `global` keyword, input validation (amount must be greater than 0)
+## Repository Contents
 
-2. **File Handling**
-   - Reading and writing files in Python
-   - Using `open()` with modes: `r`, `w`, `a`
-   - Using `with open()` to close files safely
+| File | Description |
+|------|-------------|
+| `AI (assignment no 1).pdf` | Assignment 1 |
+| `lab2.ipynb` | Lab 2 notebook |
+| `lab_task_intro_to_nlp.ipynb` | Lab task: Introduction to NLP |
 
-### Files
-- `lab2.ipynb` (functions and file handling practice)
+> More labs will be added here as the course progresses.
+
+## Tools and Libraries
+- Python 3
+- Jupyter Notebook / Google Colab
+- NumPy, Pandas, Matplotlib
+- Scikit-learn
+
+## How to Run
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/malihamehmood9999-afk/AI-Lab.git
+   ```
+2. Install Jupyter Notebook:
+   ```bash
+   pip install notebook
+   ```
+3. Open any `.ipynb` file:
+   ```bash
+   jupyter notebook
+   ```
+   Or upload the file to [Google Colab](https://colab.research.google.com).
+
+## Author
+**Maliha Mehmood**
